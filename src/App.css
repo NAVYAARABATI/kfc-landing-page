@@ -1,0 +1,137 @@
+* {
+  font-family: "poppins", sans-serif;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin: 0 auto;
+  border-bottom: 1px red solid;
+  padding: 0 40px;
+}
+.logo img {
+  width: 80px;
+}
+ul {
+  list-style: none;
+  display: flex;
+  gap: 50px;
+  font-weight: bold;
+}
+.login-btn button {
+  padding: 10px 25px;
+  border-radius: 5px;
+  background-color: red;
+  color: white;
+  font-family: bold;
+  border: none;
+  cursor: pointer;
+}
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: 40px auto;
+}
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.hero-content h1 {
+  font-size: 60px;
+  line-height: 1.2;
+}
+.hero-content p {
+  font-size: 10px;
+  margin: 20px 0;
+}
+.btn-1 {
+  padding: 10px 25px;
+  border-radius: 5px;
+  background-color: red;
+  color: white;
+  font-family: bold;
+  border: none;
+  cursor: pointer;
+}
+.hero-btns {
+  display: flex;
+  gap: 50px;
+}
+.btn-2 {
+  padding: 10px 25px;
+  border-radius: 5px;
+  background-color: transparent;
+  color: red;
+  font-family: bold;
+  border: red 1px solid;
+  cursor: pointer;
+}
+.shopping p {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.hero-icons img {
+  width: 50px;
+}
+.hero-image {
+  flex: 1;
+}
+.hero-image img {
+  width: 100%;
+  height: auto;
+}
+@media (max-width: 480px) {
+  .navbar {
+    gap: 20px;
+    flex-direction: column;
+    padding-bottom:15px;
+  }
+  ul{
+    gap:20px;
+  }
+  .hero{
+    flex-direction: column;
+  }
+  .btn-1{
+    padding: 5px 15px;
+  }
+  .btn-2{
+    padding: 5px 15px;
+  }
+  .hero-icons img {
+  width: 40px;
+}
+}
+@media (max-width: 768px) {
+  .navbar {
+    gap: 25px;
+    flex-direction: column;
+    padding-bottom:20px;
+  }
+  ul{
+    gap:25px;
+  }
+  .btn-1
+  .btn-2{
+    padding: 10px 20px;
+  }
+ }
+@media (max-width: 1024px) {
+  .navbar {
+    padding-bottom:30px;
+  }
+  ul{
+    gap:30px;
+  }
+  .btn-1
+  .btn-2{
+    padding: 15px 20px;
+  }
+ }
