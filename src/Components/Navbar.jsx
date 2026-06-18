@@ -5,16 +5,16 @@ const Navbar = () => {
     <>
       <section className="navbar">
         <div className="logo">
-          <img src="/public/REACT JS IMAGES-1/logo.webp" alt="logo" />
+          <img src="./REACT-JS-IMAGES-1/logo.webp" alt="logo" />
         </div>
         <ul>
-          <li >MENU</li>
+          <li>MENU</li>
           <li>LOCATION</li>
-          <li >ABOUT</li>
-          <li >CONTACT</li>
+          <li>ABOUT</li>
+          <li>CONTACT</li>
         </ul>
         <div className="login-btn">
-        <button >Login</button>
+          <button>Login</button>
         </div>
       </section>
     </>

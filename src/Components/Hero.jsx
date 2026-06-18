@@ -26,13 +26,13 @@ const Hero = () => {
           <div className="shopping">
             <p>Also available on</p>
             <div className="hero-icons">
-              <img src="./public/REACT JS IMAGES-1/swiggy.webp" alt="swiggy" />
-              <img src="./public/REACT JS IMAGES-1/zomato.webp" alt="zomato" />
+              <img src="./REACT-JS-IMAGES-1/swiggy.webp" alt="swiggy" />
+              <img src="./REACT-JS-IMAGES-1/zomato.webp" alt="zomato" />
             </div>
           </div>
         </div>
         <div className="hero-image">
-          <img src="./public/REACT JS IMAGES-1/kfc_png.webp" alt="kfc" />
+          <img src="./REACT-JS-IMAGES-1/kfc_png.webp" alt="kfc" />
         </div>
       </section>
     </>
